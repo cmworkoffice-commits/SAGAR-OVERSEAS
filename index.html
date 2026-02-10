@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sagar Overseas | Global Logistics Solutions</title>
+<meta name="description" content="Sagar Overseas provides global logistics, freight forwarding, customs clearance, warehousing and supply chain coordination services.">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{line-height:1.7;color:#222;background:#fff}
+img{width:100%;height:220px;object-fit:cover;border-radius:8px}
+a{text-decoration:none}
+
+.container{width:90%;max-width:1200px;margin:auto}
+
+/* BUTTONS */
+.btn{
+display:inline-block;
+padding:14px 30px;
+border-radius:30px;
+background:linear-gradient(135deg,#ff4d6d,#ff7a90);
+color:#fff;
+font-weight:bold;
+transition:.3s;
+border:none;
+cursor:pointer
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 25px rgba(255,77,109,.4)}
+.btn.alt{
+background:transparent;
+border:2px solid #fff;
+}
+
+/* HEADER */
+header{background:#0b1d2a;color:#fff;position:sticky;top:0;z-index:999}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-size:22px;font-weight:bold}
+nav ul{list-style:none;display:flex;gap:28px}
+nav ul li a{color:#fff;font-weight:500}
+.menu{display:none;font-size:26px;cursor:pointer}
+
+/* HERO */
+.hero{
+background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url("https://images.unsplash.com/photo-1542744173-8e7e53415bb0") center/cover;
+color:#fff;padding:110px 0
+}
+.hero h1{font-size:44px;margin-bottom:20px;max-width:800px}
+.hero p{max-width:750px;font-size:18px;margin-bottom:30px}
+
+/* SECTIONS */
+.section{padding:90px 0}
+.light{background:#f4f6f8}
+.dark{background:#0b1d2a;color:#fff}
+.center{text-align:center;max-width:850px;margin:auto}
+
+/* GRID */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:45px;align-items:center}
+
+/* CARDS */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:35px}
+.card{background:#fff;padding:25px;border-radius:12px}
+.card h3{margin:15px 0 10px}
+
+/* PROCESS */
+.process{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.process div{
+background:#fff;
+padding:20px;
+border-radius:10px;
+border-left:5px solid #ff4d6d
+}
+
+/* FORM */
+.contact-form{max-width:600px;margin:auto;display:grid;gap:16px}
+.contact-form input,.contact-form textarea{
+padding:14px;border-radius:6px;border:none
+}
+
+/* FOOTER */
+footer{background:#050d14;color:#fff;padding:60px 0}
+footer ul{list-style:none}
+footer li{margin:8px 0}
+footer a{color:#fff}
+
+@media(max-width:768px){
+nav ul{
+display:none;flex-direction:column;
+background:#0b1d2a;
+position:absolute;top:70px;right:20px;
+width:230px;padding:20px
+}
+nav ul.show{display:flex}
+.menu{display:block}
+.hero h1{font-size:34px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="logo">Sagar Overseas</div>
+    <nav>
+      <ul id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#logistics">Logistics</a></li>
+        <li><a href="#contact" class="btn">Contact</a></li>
+      </ul>
+      <div class="menu" onclick="toggleMenu()">☰</div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Reliable Global Logistics for Seamless Movement of Goods</h1>
+    <p>
+      Sagar Overseas provides integrated logistics and freight solutions that support
+      international trade through careful planning, regulatory compliance, and
+      efficient global coordination.
+    </p>
+    <a href="#contact" class="btn">Connect With Us</a>
+    <a href="#services" class="btn alt">Our Services</a>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container grid">
+    <div>
+      <h2>About Sagar Overseas</h2>
+      <p>
+        Sagar Overseas is a logistics-focused organization dedicated to managing
+        the movement of goods across international borders with precision and care.
+        Our operations are structured to reduce complexity and increase reliability
+        across the supply chain.
+      </p>
+      <p>
+        We work closely with exporters, importers, manufacturers, and distributors
+        to design logistics solutions that align with operational goals and compliance
+        requirements.
+      </p>
+      <p>
+        Our role extends beyond transportation—we coordinate documentation,
+        customs processes, cargo handling, and delivery workflows to ensure
+        continuity in global trade operations.
+      </p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf">
+  </div>
+</section>
+
+<section id="services" class="section light">
+  <div class="container">
+    <div class="center">
+      <h2>Our Core Services</h2>
+      <p>
+        We offer structured logistics services that ensure cargo moves securely,
+        efficiently, and in compliance with international trade regulations.
+      </p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d">
+        <h3>Freight Forwarding</h3>
+        <p>
+          Coordinated air and ocean freight services designed to support
+          international cargo movement with consistent monitoring and control.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1590650153855-d9e808231d41">
+        <h3>Customs & Compliance</h3>
+        <p>
+          Documentation handling and customs coordination to ensure
+          smooth regulatory clearance and process continuity.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55">
+        <h3>Warehousing & Distribution</h3>
+        <p>
+          Secure cargo storage and structured distribution solutions
+          that support inventory flow and market delivery.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="logistics" class="section">
+  <div class="container center">
+    <h2>Our Logistics Approach</h2>
+    <p>
+      Logistics is more than transportation—it is the coordination of people,
+      processes, information, and movement. Our logistics approach focuses on
+      planning, visibility, and risk management across every shipment.
+    </p>
+    <p>
+      By aligning transport routes, customs processes, and cargo handling methods,
+      we ensure continuity in supply chains and support stable global trade operations.
+    </p>
+  </div>
+</section>
+
+<section class="section light">
+  <div class="container">
+    <h2 class="center">Operational Workflow</h2>
+    <div class="process">
+      <div>Requirement Assessment & Planning</div>
+      <div>Routing & Coordination</div>
+      <div>Documentation Preparation</div>
+      <div>Cargo Handling & Dispatch</div>
+      <div>International Transit</div>
+      <div>Clearance & Delivery</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section dark">
+  <div class="container">
+    <h2 class="center">Contact Sagar Overseas</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="text" placeholder="Company Name">
+      <input type="text" placeholder="Cargo Type">
+      <textarea rows="5" placeholder="Describe your logistics requirement"></textarea>
+      <button class="btn">Submit</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container grid">
+    <div>
+      <h3>Sagar Overseas</h3>
+      <p>
+        A logistics-focused organization delivering structured freight and
+        supply chain coordination services across global markets.
+      </p>
+    </div>
+    <div>
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#logistics">Logistics</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleMenu(){
+  document.getElementById("navLinks").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
